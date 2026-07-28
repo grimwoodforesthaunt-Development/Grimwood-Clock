@@ -8,7 +8,8 @@ This repository contains the source code required to create and operate your own
 
 > **Important:** This repository provides the source code only. It does not include an active Discord bot account, private Discord server, hosting service, or private environment variables. You must create and configure your own Discord application before the bot can operate.
 
----
+--- this was mode by
+Developed and maintained by officialdarkevilpark.
 
 ## 📋 Table of Contents
 
